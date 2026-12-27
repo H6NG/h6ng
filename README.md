@@ -1,14 +1,10 @@
 # Hang Liu 👋
 
-*Computer Engineering @ UBC · BASc Co-op*
+I'm a computer engineering student at UBC (BASc, Co-op), and I'm looking for a co-op.
 
-Currently looking for co-op opportunities.
+[h4ng.dev](https://h4ng.dev) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/h4ng/) &nbsp;·&nbsp; [Email](mailto:hglu@student.ubc.ca)
 
-[h4ng.dev](https://h4ng.dev) &nbsp;·&nbsp; [GitHub](https://github.com/h6ng) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/h4ng/) &nbsp;·&nbsp; [Email](mailto:hglu@student.ubc.ca)
-
----
-
-### Skills & Tools
+### Skills and tools
 
 `C++` `Embedded C` `SystemVerilog` `Python` `PyTorch` `React` `Flask`
 
@@ -16,17 +12,17 @@ Currently looking for co-op opportunities.
 
 | Project | Description |
 |---|---|
-| [**NECAI**](https://github.com/h6ng/necai) | Chess engine combining a C++ negamax search with a PyTorch evaluator trained on Stockfish positions, served through a Flask API to a React frontend. |
-| [**MarketFlux**](https://github.com/h6ng/.getMarketFlux) | Trade on what you know, without risk — full-stack prediction market platform where users trade probability shares on real-world events. |
-| [**coding-problems**](https://github.com/h6ng/coding-problems) | Solving HackerRank / LeetCode / CodeForces problems until I get a job or an internship. |
-| [**custom-cpu**](https://github.com/h6ng/custom-cpu) | 32-bit RISC-V CPU on an FPGA featuring a 5-stage pipeline architecture with hazard detection and resolution mechanisms. |
-| [**fpga-tron**](https://github.com/h6ng/fpga-tron) | Real-time Tron light-cycle game in Embedded C on a RISC-V FPGA platform with VGA graphics rendering and memory-mapped I/O. |
-| [**iamP**](https://github.com/h6ng/iamP) | Image processing engine that classifies and labels images, using machine learning to recognize patterns for object detection. |
-| **Greppable** | Grep for meaning, not just strings — upload documents, ask questions in plain language, and get answers with citations back to the exact page. Built on a Postgres-backed job queue with concurrent workers for PDFs at scale, exposed over MCP so Claude can search your corpus directly. |
-| **QFlow** | Trading bot built around a five-stage pipeline, from data ingestion through signal generation to trade execution. |
+| [NECAI](https://github.com/h6ng/necai) ([demo](https://necai.onrender.com)) | Chess engine. A C++ negamax search picks the moves, and a PyTorch model trained on Stockfish positions gives a second opinion on the board. Flask API, React frontend. |
+| [MarketFlux](https://github.com/h6ng/.getMarketFlux) ([site](https://marketflux.app)) | Full-stack prediction market where you trade probability shares on real-world events, without the risk. |
+| [custom-cpu](https://github.com/h6ng/custom-cpu) | In progress: a 32-bit RISC-V CPU on an FPGA, with a 5-stage pipeline that detects and resolves hazards. |
+| [fpga-tron](https://github.com/h6ng/fpga-tron) | Tron light-cycle game in Embedded C, running in real time on a RISC-V FPGA platform. Draws to a VGA monitor through memory-mapped I/O. |
+| [iamP](https://github.com/h6ng/iamP) | Image processing engine that uses machine learning to detect objects, then classify and label them. |
+| Greppable | Upload documents, ask questions in plain language, and get answers that cite the exact page. Concurrent workers process large batches of PDFs from a Postgres job queue, and Claude can search your documents over MCP. |
+| QFlow | Trading bot with a five-stage pipeline that runs from data ingestion through signal generation to trade execution. |
+| [coding-problems](https://github.com/h6ng/coding-problems) | HackerRank, LeetCode and CodeForces problems, until I get a job or an internship. |
 
 <details>
 <summary>GitHub metrics</summary>
 <br>
-<img src="https://raw.githubusercontent.com/h6ng/h6ng/main/github-metrics.svg">
+<img src="https://raw.githubusercontent.com/h6ng/h6ng/main/github-metrics.svg" alt="GitHub metrics for h6ng">
 </details>
