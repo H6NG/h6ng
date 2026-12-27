@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 300" width="1280" height="300" role="img" aria-label="Hang Liu, Computer Engineering at UBC">
+<rect x="1" y="1" width="1278" height="298" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+<path d="M760 62V238" stroke="#1c2129" stroke-width="2"/>
+<path d="M832 62V238" stroke="#1c2129" stroke-width="2"/>
+<path d="M904 62V238" stroke="#1c2129" stroke-width="2"/>
+<path d="M976 62V238" stroke="#1c2129" stroke-width="2"/>
+<path d="M1048 62V238" stroke="#1c2129" stroke-width="2"/>
+<path d="M1120 62V238" stroke="#1c2129" stroke-width="2"/>
+<path d="M1192 62V238" stroke="#1c2129" stroke-width="2"/>
+<text x="64" y="150" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="72" font-weight="700" letter-spacing="-1.5" fill="#f0f6fc">Hang Liu</text>
+<text x="67" y="200" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="28" fill="#9198a1">Computer Engineering at UBC</text>
+<path d="M760 98V70H796V98H832V70H868V98H904V70H940V98H976V70H1012V98H1048V70H1084V98H1120V70H1156V98H1192" fill="none" stroke="#9198a1" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M760 164H832L838 136H1120L1126 164H1192" fill="none" stroke="#4493f8" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M760 216H832M1120 216H1192" stroke="#9198a1" stroke-width="2.5"/>
+<path d="M832 216L839 200H897L904 216L897 232H839Z" fill="#4493f8" fill-opacity=".12" stroke="#4493f8" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="868" y="222.5" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="18" fill="#f0f6fc">48</text>
+<path d="M904 216L911 200H969L976 216L969 232H911Z" fill="#4493f8" fill-opacity=".12" stroke="#4493f8" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="940" y="222.5" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="18" fill="#f0f6fc">41</text>
+<path d="M976 216L983 200H1041L1048 216L1041 232H983Z" fill="#4493f8" fill-opacity=".12" stroke="#4493f8" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="1012" y="222.5" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="18" fill="#f0f6fc">4E</text>
+<path d="M1048 216L1055 200H1113L1120 216L1113 232H1055Z" fill="#4493f8" fill-opacity=".12" stroke="#4493f8" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="1084" y="222.5" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="18" fill="#f0f6fc">47</text>
+<text x="740" y="90" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="18" fill="#9198a1">clk</text>
+<text x="740" y="156" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="18" fill="#9198a1">valid</text>
+<text x="740" y="222" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="18" fill="#9198a1">data</text>
+</svg>
